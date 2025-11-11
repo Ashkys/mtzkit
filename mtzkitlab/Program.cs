@@ -6,7 +6,7 @@
         {
             while(true)
             {
-              Console.WriteLine("I like programming!");
+              Console.WriteLine("I like play games!");
             }
         }
     }
